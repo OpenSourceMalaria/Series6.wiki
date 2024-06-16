@@ -1,5 +1,10 @@
-**Resources**
+# **Resources**
 
-**Molecules and How to Visualize Them**
+## **Molecules and How to Visualize Them**
 
 [Google Sheet of all OSM Compounds](https://docs.google.com/spreadsheets/d/1Rvy6OiM291d1GN_cyT6eSw_C3lSuJ1jaR7AJa8hgGsc/edit?gid=510297618#gid=510297618) (Can filter Series 6).
+
+[Sister sheet that explains column headings (i.e. assays used).](https://docs.google.com/spreadsheets/d/1CyF9O1zu46I-l2eRgRtMK8oBZRJV2um0482j17aVIC4/edit?gid=0#gid=0)
+
+## Lab Notebook
+[Wellington's Lab Notebook. Wellington is a current PhD student at UCL.](https://uk-mynotebook.labarchives.com/share/Wellington%2520Da%2520Silva/MC4wfDIzMTE2LzAvVHJlZU5vZGUvNDk4OTkwMXwwLjA=)
