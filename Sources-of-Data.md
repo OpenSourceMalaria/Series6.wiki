@@ -7,4 +7,4 @@
 [Sister sheet that explains column headings (i.e. assays used).](https://docs.google.com/spreadsheets/d/1CyF9O1zu46I-l2eRgRtMK8oBZRJV2um0482j17aVIC4/edit?gid=0#gid=0)
 
 ## Lab Notebook
-[Wellington's Lab Notebook. Wellington is a current PhD student at UCL.](https://uk-mynotebook.labarchives.com/share/Wellington%2520Da%2520Silva/MC4wfDIzMTE2LzAvVHJlZU5vZGUvNDk4OTkwMXwwLjA=)
+[Wellington's Lab Notebook. Wellington Da Silva is a current PhD student at UNICAMP and a visitor at University College London](https://uk-mynotebook.labarchives.com/share/Wellington%2520Da%2520Silva/MC4wfDIzMTE2LzAvVHJlZU5vZGUvNDk4OTkwMXwwLjA=)
