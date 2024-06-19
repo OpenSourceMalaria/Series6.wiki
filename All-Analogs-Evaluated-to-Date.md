@@ -1,4 +1,4 @@
-## Compounds Synthesised and Biologically Evaluated (oldest on top, newest at the bottom)
+## Compounds Synthesised and Biologically Evaluated 
 
 The marinoquinolines evaluated to date are presented in Figure 1.
 
