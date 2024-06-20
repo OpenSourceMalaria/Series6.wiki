@@ -1,7 +1,5 @@
 ## Background
-[[Origins of this Project]]
-
-[[Story So Far]]
+[[Origins of this Project/Story So Far]]
 
 [[Sources of Data]]
 
