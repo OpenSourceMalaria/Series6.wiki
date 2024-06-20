@@ -1,7 +1,6 @@
 ### ## Background
-[[Origins of this Project/Story So Far]]
+[[Origins of this Project and Story So Far]]
 
-[[https://github.com/OpenSourceMalaria/Series6/wiki/Origins-of-this-Project-and-Story-So-Far]]
 
 [[Sources of Data]]
 
